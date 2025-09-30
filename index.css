@@ -1,4 +1,7 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
+html{
+    scrool-behaviour: smooth;
+}
 :root {
     --primary-color: #2563eb;
     --bg-color: #1a1a1a;
@@ -114,3 +117,4 @@ footer {
     .home { flex-direction: column; text-align: center; }
     .home .right img { width: 220px; }
 }
+
